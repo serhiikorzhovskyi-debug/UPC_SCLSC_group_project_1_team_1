@@ -1,0 +1,4 @@
+[flake8]
+per-file-ignores =
+    10_Dask/lab_starter.py:E402,E501
+    10_Dask/mem_guard.py:E501
